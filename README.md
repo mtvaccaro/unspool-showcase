@@ -6,13 +6,11 @@ Unspool turns a podcast episode into social-ready video clips. You read the tran
 
 I designed and built it on my own: product, brand, design system and the full-stack app. The source is private, so this repo is a case study.
 
-![The Unspool canvas: one episode branching into clips, combined into a reel, with the transcript and export panel on the right](images/canvas.jpg)
-
-## See it in action
-
 ![Unspool in use: AI-suggested clips appear on the canvas, the transcript highlights each clip, then the clip is styled and exported as captioned video](images/demo.gif)
 
-<a href="https://www.youtube.com/watch?v=O0bn_UeaVRQ"><img src="images/demo-video.jpg" width="560" alt="Watch the Unspool Studio product demo on YouTube"></a>
+For a narrated walkthrough, watch the [product demo on YouTube](https://www.youtube.com/watch?v=O0bn_UeaVRQ).
+
+<a href="https://www.youtube.com/watch?v=O0bn_UeaVRQ"><img src="images/demo-video.jpg" width="420" alt="Watch the Unspool Studio product demo on YouTube"></a>
 
 ## The problem
 
@@ -32,10 +30,7 @@ The selection bar has keyboard shortcuts on every action (Space to play, Enter t
 
 Clipping isn't linear. You pull a few moments from one episode, compare them, and stitch the best into a reel. A timeline fights that, so Unspool uses a node canvas: sources at the top, clips branching off them, reels collecting clips. The structure of the work stays visible.
 
-<p align="center">
-  <img src="images/source-to-clips.jpg" width="49%" alt="A source episode on the canvas with three clips branching from it">
-  <img src="images/suggest-clips.jpg" width="49%" alt="A source card with the transcript open and a Suggest Clips button">
-</p>
+![One episode branching into three clips, combined into a reel, with the transcript and export options on the right](images/canvas.jpg)
 
 ## AI as a starting point
 
