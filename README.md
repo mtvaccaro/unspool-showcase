@@ -1,0 +1,53 @@
+# Unspool Studio
+
+Unspool turns a podcast episode into social-ready video clips. You read the transcript, highlight what's worth sharing, and export vertical video with captions. AI suggests the best moments to start from.
+
+**Live at [unspoolstudio.com](https://unspoolstudio.com)** (early access).
+
+I designed and built it on my own: product, brand, design system and the full-stack app. The source is private, so this repo is a case study.
+
+![The Unspool canvas: one episode branching into clips, combined into a reel, with the transcript and export panel on the right](images/canvas.jpg)
+
+## The problem
+
+Podcasters know clips grow an audience, but cutting them is slow. Most tools hand you a waveform and a timeline, which assumes you think in seconds and know how to edit. The person who records a show is often not the person who has time to clip it.
+
+## The bet: the transcript is the interface
+
+If you can read, you can clip. In Unspool you never scrub audio. You click a word, extend the selection, and press Enter.
+
+<p align="center">
+  <img src="images/transcript-clip.jpg" width="440" alt="Selecting a passage in the transcript, with a floating bar to play, clip or clear">
+</p>
+
+The selection bar has keyboard shortcuts on every action (Space to play, Enter to clip, Esc to clear), so a practiced user can clip an episode without touching the mouse.
+
+## A canvas instead of a timeline
+
+Clipping isn't linear. You pull a few moments from one episode, compare them, and stitch the best into a reel. A timeline fights that, so Unspool uses a node canvas: sources at the top, clips branching off them, reels collecting clips. The structure of the work stays visible.
+
+<p align="center">
+  <img src="images/source-to-clips.jpg" width="49%" alt="A source episode on the canvas with three clips branching from it">
+  <img src="images/suggest-clips.jpg" width="49%" alt="A source card with the transcript open and a Suggest Clips button">
+</p>
+
+## AI as a starting point
+
+**Suggest Clips** reads the transcript and proposes moments worth sharing, each with a title and a summary. Suggestions land on the canvas as ordinary clips, so you can keep, trim or delete them the same way as your own. You can rate each suggestion with a thumbs up or down. Clip agents go further: an agent follows a show, and when a new episode drops it proposes clips and emails you.
+
+## From idea to shipped
+
+- **Search any podcast, or bring your own audio.** Episodes come in through podcast search or upload, then get transcribed with speaker labels and names.
+- **Export for each platform.** YouTube, Shorts, TikTok, Instagram and LinkedIn sizes, with burned-in captions, a speaker footer and an optional waveform.
+- **A real design system.** I designed the components in Figma and migrated the whole app onto shared tokens, so the product and the Figma file stay in step.
+- **Hard problems along the way.** Many podcasts use dynamic ad insertion, so the audio you download can differ from the audio that was transcribed and the captions drift. Unspool now seals the audio it transcribed and always renders from that copy.
+
+## Under the hood
+
+Next.js and React, Supabase (Postgres, auth, storage), AssemblyAI for transcription and speaker identification, OpenAI for clip suggestions and the agent, Resend for email, PostHog for product analytics, deployed on Vercel. About 1,300 commits since August 2025, with a Vitest suite.
+
+![Unspool landing page](images/landing.jpg)
+
+---
+
+[Matt Vaccaro](https://github.com/mtvaccaro), product designer and builder in New York.
