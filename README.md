@@ -21,7 +21,7 @@ Podcasters know clips grow an audience, but cutting them is slow. Most tools han
 If you can read, you can clip. In Unspool you never scrub audio. You click a word, extend the selection, and press Enter.
 
 <p align="center">
-  <img src="images/transcript-clip.jpg" width="440" alt="Selecting a passage in the transcript, with a floating bar to play, clip or clear">
+  <img src="images/transcript-select.jpg" width="420" alt="A passage selected in the transcript, with a floating bar to clip it (Enter) or play it">
 </p>
 
 The selection bar has keyboard shortcuts on every action (Space to play, Enter to clip, Esc to clear), so a practiced user can clip an episode without touching the mouse.
@@ -32,9 +32,15 @@ Clipping isn't linear. You pull a few moments from one episode, compare them, an
 
 ## AI as a starting point
 
-**Suggest Clips** reads the transcript and proposes moments worth sharing, each with a title and a summary. Suggestions land on the canvas as ordinary clips, marked Suggested, and the transcript highlights the exact passage each one covers. You keep, trim or delete them like any clip you made yourself. You can rate each suggestion with a thumbs up or down. Clip agents go further: an agent follows a show, and when a new episode drops it proposes clips and emails you.
+**Suggest Clips** reads the transcript and proposes moments worth sharing, each with a title and a summary. Suggestions land on the canvas as ordinary clips, marked Suggested, and the transcript highlights the exact passage each one covers. You keep, trim or delete them like any clip you made yourself. You can rate each suggestion with a thumbs up or down.
 
 ![Suggested clips on the canvas, with the transcript highlighting the passage for the selected clip](images/app-canvas-transcript.jpg)
+
+## Clip agents
+
+An agent follows a show. When a new episode drops, it transcribes it, picks the moments worth clipping and posts them to a feed, one message per episode, with each clip ready to play or open in a canvas. You tell it how you work once: email per episode or a daily digest, clip length, how many clips per episode, and the aspect ratio, color palette and caption font to render in. Thumbs up or down on each batch tells it how it did.
+
+![The clip agent feed for one show, with the settings that control it: notifications, clip length, clips per episode, aspect ratio, palette and caption font](images/agent.jpg)
 
 ## From idea to shipped
 
