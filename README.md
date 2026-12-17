@@ -8,6 +8,12 @@ I designed and built it on my own: product, brand, design system and the full-st
 
 ![The Unspool canvas: one episode branching into clips, combined into a reel, with the transcript and export panel on the right](images/canvas.jpg)
 
+## See it in action
+
+![Unspool in use: AI-suggested clips appear on the canvas, the transcript highlights each clip, then the clip is styled and exported as captioned video](images/demo.gif)
+
+<a href="https://www.youtube.com/watch?v=O0bn_UeaVRQ"><img src="images/demo-video.jpg" width="560" alt="Watch the Unspool Studio product demo on YouTube"></a>
+
 ## The problem
 
 Podcasters know clips grow an audience, but cutting them is slow. Most tools hand you a waveform and a timeline, which assumes you think in seconds and know how to edit. The person who records a show is often not the person who has time to clip it.
@@ -33,14 +39,18 @@ Clipping isn't linear. You pull a few moments from one episode, compare them, an
 
 ## AI as a starting point
 
-**Suggest Clips** reads the transcript and proposes moments worth sharing, each with a title and a summary. Suggestions land on the canvas as ordinary clips, so you can keep, trim or delete them the same way as your own. You can rate each suggestion with a thumbs up or down. Clip agents go further: an agent follows a show, and when a new episode drops it proposes clips and emails you.
+**Suggest Clips** reads the transcript and proposes moments worth sharing, each with a title and a summary. Suggestions land on the canvas as ordinary clips, marked Suggested, and the transcript highlights the exact passage each one covers. You keep, trim or delete them like any clip you made yourself. You can rate each suggestion with a thumbs up or down. Clip agents go further: an agent follows a show, and when a new episode drops it proposes clips and emails you.
+
+![Suggested clips on the canvas, with the transcript highlighting the passage for the selected clip](images/app-canvas-transcript.jpg)
 
 ## From idea to shipped
 
 - **Search any podcast, or bring your own audio.** Episodes come in through podcast search or upload, then get transcribed with speaker labels and names.
-- **Export for each platform.** YouTube, Shorts, TikTok, Instagram and LinkedIn sizes, with burned-in captions, a speaker footer and an optional waveform.
+- **Export for each platform.** Pick a platform and aspect ratio (wide, square or vertical) and a caption style. Exports carry burned-in captions, a speaker footer and an optional waveform.
 - **A real design system.** I designed the components in Figma and migrated the whole app onto shared tokens, so the product and the Figma file stay in step.
 - **Hard problems along the way.** Many podcasts use dynamic ad insertion, so the audio you download can differ from the audio that was transcribed and the captions drift. Unspool now seals the audio it transcribed and always renders from that copy.
+
+![Styling a clip for export: platform, aspect ratio and caption palette, with a live preview](images/app-export.jpg)
 
 ## Under the hood
 
