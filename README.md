@@ -30,8 +30,6 @@ The selection bar has keyboard shortcuts on every action (Space to play, Enter t
 
 Clipping isn't linear. You pull a few moments from one episode, compare them, and stitch the best into a reel. A timeline fights that, so Unspool uses a node canvas: sources at the top, clips branching off them, reels collecting clips. The structure of the work stays visible.
 
-![One episode branching into three clips, combined into a reel, with the transcript and export options on the right](images/canvas.jpg)
-
 ## AI as a starting point
 
 **Suggest Clips** reads the transcript and proposes moments worth sharing, each with a title and a summary. Suggestions land on the canvas as ordinary clips, marked Suggested, and the transcript highlights the exact passage each one covers. You keep, trim or delete them like any clip you made yourself. You can rate each suggestion with a thumbs up or down. Clip agents go further: an agent follows a show, and when a new episode drops it proposes clips and emails you.
